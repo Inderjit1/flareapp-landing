@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flare: Lupus Symptom &amp; Lab Log</title>
+<style>
+:root {
+  --bg:        #FAF3F8;
+  --bg-alt:    #F3E1EC;
+  --bg-card:   #FFFFFF;
+  --text:      #2A0F22;
+  --text-2:    #7A4A68;
+  --accent:    #8A2A6B;
+  --accent-soft: #F4D4E8;
+  --border:    #E6C6DA;
+  --hero-bg:   #2A0F22;
+  --hero-text: #FBEAF4;
+  --hero-text-2: #E0A8C8;
+  --hero-border: #5A2748;
+  --radius:    8px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:        #1A0F16;
+    --bg-alt:    #22141D;
+    --bg-card:   #2A1824;
+    --text:      #FBE6F2;
+    --text-2:    #D49BBE;
+    --accent:    #E08BC0;
+    --accent-soft: #3A1F31;
+    --border:    #4A2A3E;
+  }
+}
+:root[data-theme="dark"] {
+  --bg:        #1A0F16;
+  --bg-alt:    #22141D;
+  --bg-card:   #2A1824;
+  --text:      #FBE6F2;
+  --text-2:    #D49BBE;
+  --accent:    #E08BC0;
+  --accent-soft: #3A1F31;
+  --border:    #4A2A3E;
+}
+:root[data-theme="light"] {
+  --bg:        #FAF3F8;
+  --bg-alt:    #F3E1EC;
+  --bg-card:   #FFFFFF;
+  --text:      #2A0F22;
+  --text-2:    #7A4A68;
+  --accent:    #8A2A6B;
+  --accent-soft: #F4D4E8;
+  --border:    #E6C6DA;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+}
+a { color: var(--accent); }
+.nav {
+  background: var(--hero-bg);
+  border-bottom: 1px solid var(--hero-border);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 760px; margin: 0 auto; padding: 0 24px;
+  height: 60px;
+}
+.nav-logo {
+  font-family: 'Palatino Linotype', Palatino, Georgia, serif;
+  font-size: 1.35rem; font-weight: 700;
+  color: var(--hero-text); letter-spacing: -0.01em;
+}
+.nav-logo span { color: #F0A35E; }
+.nav-back { font-size: 0.85rem; color: var(--hero-text-2); text-decoration: none; }
+.container { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+h1 {
+  font-family: 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.updated { font-size: 0.85rem; color: var(--text-2); margin-bottom: 40px; }
+h2 {
+  font-size: 1.2rem; font-weight: 600; margin: 36px 0 12px;
+}
+p, li { color: var(--text-2); font-size: 0.96rem; margin-bottom: 14px; }
+ul { padding-left: 22px; margin-bottom: 14px; }
+strong { color: var(--text); }
+.callout {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 24px 0;
+}
+.callout p { color: var(--text); margin-bottom: 0; }
+footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 24px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-2);
+}
+</style>
+<style>
+.hero{max-width:720px;margin:0 auto;padding:64px 24px 24px;text-align:center}
+.hero h1{font-size:40px;line-height:1.15;margin-bottom:16px}
+.hero p{color:var(--text-2);font-size:18px}
+.grid{max-width:720px;margin:24px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.card{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card h3{font-size:16px;margin-bottom:6px}.card p{color:var(--text-2);font-size:15px}
+.foot{max-width:720px;margin:40px auto;padding:0 24px 40px;color:var(--text-2);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<section class="hero">
+<h1>Flare</h1>
+<p>A private lupus diary. Log flares and what may have set them off, rate your symptoms each day, and keep your lab results in one place for your next appointment.</p>
+</section>
+<section class="grid">
+<div class="card"><h3>Flare log</h3><p>Record when a flare starts and eases, how bad it was, and the triggers you noticed.</p></div>
+<div class="card"><h3>Rate your day in a minute</h3><p>Eleven common symptoms, from joint pain and fatigue to rash, rated 0 to 5.</p></div>
+<div class="card"><h3>Track your labs</h3><p>Log anti-dsDNA, complement C3 and C4, ESR, CRP and more, and watch each trend over time.</p></div>
+<div class="card"><h3>Doctor report</h3><p>A PDF or CSV of your ratings, flares and lab results, with your questions at the top (Flare+).</p></div>
+<div class="card"><h3>Medication checklist</h3><p>Check off hydroxychloroquine and other medications each day, with reminders and streaks (Flare+).</p></div>
+<div class="card"><h3>Private by design</h3><p>No account, no ads. Your entries stay on your iPhone; only anonymous app-usage counts are sent, and you can turn them off.</p></div>
+</section>
+<p class="foot"><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a><br>© 2026 Flare. Flare is a tracking tool, not medical advice. It does not diagnose lupus or advise on treatment.</p>
+</body>
+</html>

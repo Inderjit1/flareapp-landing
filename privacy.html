@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Flare</title>
+<style>
+:root {
+  --bg:        #FAF3F8;
+  --bg-alt:    #F3E1EC;
+  --bg-card:   #FFFFFF;
+  --text:      #2A0F22;
+  --text-2:    #7A4A68;
+  --accent:    #8A2A6B;
+  --accent-soft: #F4D4E8;
+  --border:    #E6C6DA;
+  --hero-bg:   #2A0F22;
+  --hero-text: #FBEAF4;
+  --hero-text-2: #E0A8C8;
+  --hero-border: #5A2748;
+  --radius:    8px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:        #1A0F16;
+    --bg-alt:    #22141D;
+    --bg-card:   #2A1824;
+    --text:      #FBE6F2;
+    --text-2:    #D49BBE;
+    --accent:    #E08BC0;
+    --accent-soft: #3A1F31;
+    --border:    #4A2A3E;
+  }
+}
+:root[data-theme="dark"] {
+  --bg:        #1A0F16;
+  --bg-alt:    #22141D;
+  --bg-card:   #2A1824;
+  --text:      #FBE6F2;
+  --text-2:    #D49BBE;
+  --accent:    #E08BC0;
+  --accent-soft: #3A1F31;
+  --border:    #4A2A3E;
+}
+:root[data-theme="light"] {
+  --bg:        #FAF3F8;
+  --bg-alt:    #F3E1EC;
+  --bg-card:   #FFFFFF;
+  --text:      #2A0F22;
+  --text-2:    #7A4A68;
+  --accent:    #8A2A6B;
+  --accent-soft: #F4D4E8;
+  --border:    #E6C6DA;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+}
+a { color: var(--accent); }
+.nav {
+  background: var(--hero-bg);
+  border-bottom: 1px solid var(--hero-border);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 760px; margin: 0 auto; padding: 0 24px;
+  height: 60px;
+}
+.nav-logo {
+  font-family: 'Palatino Linotype', Palatino, Georgia, serif;
+  font-size: 1.35rem; font-weight: 700;
+  color: var(--hero-text); letter-spacing: -0.01em;
+}
+.nav-logo span { color: #F0A35E; }
+.nav-back { font-size: 0.85rem; color: var(--hero-text-2); text-decoration: none; }
+.container { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+h1 {
+  font-family: 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.updated { font-size: 0.85rem; color: var(--text-2); margin-bottom: 40px; }
+h2 {
+  font-size: 1.2rem; font-weight: 600; margin: 36px 0 12px;
+}
+p, li { color: var(--text-2); font-size: 0.96rem; margin-bottom: 14px; }
+ul { padding-left: 22px; margin-bottom: 14px; }
+strong { color: var(--text); }
+.callout {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin: 24px 0;
+}
+.callout p { color: var(--text); margin-bottom: 0; }
+footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 24px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-2);
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">Flare<span>.</span></div>
+    <a class="nav-back" href="index.html">&larr; Back to Flare</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 12, 2026</p>
+
+  <div class="callout">
+    <p><strong>The short version:</strong> Flare stores everything you enter locally on your iPhone using Apple's SwiftData framework. There is no account. Your health data never leaves your device. Flare sends anonymous app-usage events (for example, "a log was saved") to PostHog so we can see which features are used; these contain no health data and are not linked to you.</p>
+  </div>
+
+  <h2>1. Information We Collect</h2>
+  <p>Flare does not require you to create an account and does not collect your name, email address, or any other identifying information in order to use the app.</p>
+  <p>All data you enter into Flare — including your daily symptom ratings, flares, lab results, medications, and notes — is stored exclusively on your device using Apple's on-device SwiftData storage framework. This data is never transmitted to Flare's developer or to any third party.</p>
+  <p>If you choose to email us, including through Send Feedback in the app, we receive your email address and whatever you write, and use them to read and reply to your message. Flare does not attach any of your health data.</p>
+
+  <h2>2. Subscriptions &amp; Payment</h2>
+  <p>Flare+ subscriptions and the lifetime purchase are processed entirely by Apple through StoreKit. Flare's developer never receives your payment information. The only network communication Flare performs related to subscriptions is the standard App Store receipt validation, handled directly between your device and Apple's servers.</p>
+
+  <h2>3. Data Deletion</h2>
+  <p>Because all data lives only on your device, deleting the Flare app deletes all associated data immediately and permanently. There is no copy retained anywhere else.</p>
+
+  <h2>4. Anonymous Usage Analytics</h2>
+  <p>Flare uses PostHog, an analytics service, to count anonymous app-usage events: onboarding being completed, a rating being saved, a flare being saved, the Flare+ screen being viewed, a report being exported, and a purchase being completed (with the product name). Events can include simple details such as a rounded count of how many symptoms were rated, never which ones or how severe.</p>
+  <p>These events never include your ratings, symptoms, flares, lab results, medications, notes, or any other health information. Flare does not create a profile of you, does not use advertising, and does not track you across other apps or websites. You can turn the events off at any time in Settings under Share anonymous usage counts. PostHog processes the events on Flare's behalf under its own privacy policy (<a href="https://posthog.com/privacy">posthog.com/privacy</a>).</p>
+
+  <h2>5. Children's Privacy</h2>
+  <p>Flare is not directed at children under 13, and we do not knowingly collect any information from children, consistent with the fact that the app itself collects no information from anyone.</p>
+
+  <h2>6. Changes to This Policy</h2>
+  <p>If this policy changes, the updated version will be posted at this URL with a revised "Last updated" date.</p>
+
+  <h2>7. Contact</h2>
+  <p>Questions about this policy can be sent to <a href="mailto:michaelsingh790@gmail.com">michaelsingh790@gmail.com</a>.</p>
+</div>
+
+<footer>
+  &copy; 2026 Flare. Not medical advice.
+</footer>
+
+</body>
+</html>
